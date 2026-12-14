@@ -1,8 +1,30 @@
-# Project Xpider — HyperOS 4 Launcher (`RELEASE-8.0.2.0-Nholm`)
+<div align="center">
 
-A custom-tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** module for rooted HyperOS 4 devices, evolved from **Launcher Mod v7.5 by Kashi** and rebuilt for HyperOS 4 as **v8** under **Project Xpider**.
+# Project Xpider — HyperOS 4 Launcher
 
-> **Notice:** This repository hosts official releases, documentation, and changelogs only. The modified application source remains **closed source**.
+**`RELEASE-8.0.2.0-Nholm` (v8)**
+
+A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / KernelSU / APatch module — evolved from **Launcher Mod v7.5 by Kashi** and engineered for **HyperOS 4**.
+
+[![Version](https://img.shields.io/badge/Release-8.0.2.0--Nholm-blue?style=for-the-badge)](https://github.com/noirholm/Hyperos-Launcher/releases)
+[![Target](https://img.shields.io/badge/Target-HyperOS%204-orange?style=for-the-badge)](#requirements)
+[![Runtime](https://img.shields.io/badge/Base-Java%20%2F%20Kotlin%20(ART)-success?style=for-the-badge)](#architecture-note)
+[![Source](https://img.shields.io/badge/Source-Closed%20Source-lightgrey?style=for-the-badge)](#)
+
+[Download Latest Release](https://github.com/noirholm/Hyperos-Launcher/releases) • [Features](#features) • [Screenshots](#screenshots) • [Installation](#installation) • [Credits](#credits)
+
+</div>
+
+---
+
+## Architecture Note
+
+> [!NOTE]
+> **This is NOT a Rust-based launcher.**
+> Project Xpider HyperOS 4 Launcher is built natively on the **Java / Kotlin (Android ART)** `com.miui.home` codebase — preserving native HyperOS system integration, low-level Folme physics animations, and RenderEffect/shader pipelines, paired with automatic **ART `speed` AOT compilation** on first boot.
+
+> [!IMPORTANT]
+> **Closed Source:** This repository hosts official releases, documentation, and changelogs only. Modified application binaries and smali/source files are kept closed source.
 
 ---
 
@@ -10,60 +32,69 @@ A custom-tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** module f
 
 ### Visuals & Glass Effects
 - **HOS4 Native Soft Glass & Frosted Glass** — Switchable Glass Texture Styles with refracted rim highlights across the dock, folders, search pill, and widgets.
-- **Smooth Recents & Full Edit Blur** — Smoothly animated blur transitions in Recents (with Light / Heavy / Disabled options) and full-screen blur in Home Edit & Shortcut Menu popups.
-- **App Drawer Blur & Top-Left Quick Rename** — Clean rounded-corner blur in the App Drawer with a top-left quick rename pen icon on long-press (no resize clutter).
-- **Notification Badge Edge Light & Frosted Pill** — Customizable notification badge styles (`Edge Light`, `Badge count in center`, `Frosted Pill`, adjustable edge glow opacity, accent colors, and animation speed).
+- **Smooth Recents & Full Edit Blur** — Smoothly eased blur transitions in Recents (`Disabled` / `Light` / `Heavy`) plus full-screen blur in Home Edit and Shortcut Menu popups.
+- **App Drawer Blur & Top-Left Quick Rename** — Clean rounded-corner blur in the App Drawer with a top-left quick rename pen icon on long-press (without resize clutter).
+- **Notification Badge Edge Light & Frosted Pill** — Customizable notification badge styles (`Edge Light`, `Badge count in center`, `Frosted Pill`), adjustable edge glow opacity, accent colors, and animation speed.
 
-### Productivity & Layout
-- **Widget Stacking & Widget Stitching** — Native widget stacking and multi-widget stitching support directly on the home screen.
+### Productivity & Navigation
+- **Widget Stacking & Widget Stitching** — Native widget stacking and multi-widget stitching directly on the home screen.
 - **CTS in Button Navs** — Circle to Search trigger support in 3-button navigation mode.
 - **Recents Shortcut Wheel** — Quick-access shortcut wheel in Recents.
-- **Off-Page App Closing Animation** — Smooth off-page app close animations with parallax tuning.
+- **Off-Page App Closing Animation** — Smooth off-page app close animations with refined wallpaper parallax.
 
-### Performance & Compatibility
+### Performance & Stability
 - **Lite Mode for Low-End Devices** — Toggleable Lite Mode in Launcher Settings to disable intensive textures for battery saving and smoother performance on lower-end hardware.
-- **High-End Features Unlocked for All** — Flagship launcher animations, blur pipelines, and effects unlocked regardless of device tier.
-- **Stability, Layout & Animation Bug Fixes** — Eliminates UI-thread wallpaper decoding stalls during folder close, prevents stale workspace scroll springs from cancelling folder animations, and fixes recents/quick-switch blur layering.
-- **Auto ART Speed Cache (Module Feature)** — Automatically compiles `com.miui.home` with `cmd package compile -m speed` on first boot via `service.sh` for instant responsiveness.
+- **High-End Features Unlocked for All** — Flagship animations, blur pipelines, and visual effects unlocked regardless of device tier.
+- **Animation & Render Fixes** — Eliminates UI-thread wallpaper decoding stalls during folder close, prevents stale workspace scroll springs from cancelling folder close animations, and fixes recents/quick-switch blur layering.
+
+### Module Feature
+- **Auto ART Speed Cache on First Boot** — Automatically runs `cmd package compile -m speed -f com.miui.home` on first boot via `service.sh` for instant responsiveness and zero cold-start jank.
 
 ---
 
 ## Screenshots
 
+<div align="center">
+
 | Home & Soft Glass Dock | Stitched Widgets & Large Folders | Open Folder Blur |
 | :---: | :---: | :---: |
-| <img src="screenshots/home.png" width="260" alt="Home Screen" /> | <img src="screenshots/widgets.png" width="260" alt="Stitched Widgets" /> | <img src="screenshots/folder.png" width="260" alt="Open Folder" /> |
+| <img src="screenshots/home.png" width="250" alt="Home Screen" /> | <img src="screenshots/widgets.png" width="250" alt="Stitched Widgets" /> | <img src="screenshots/folder.png" width="250" alt="Open Folder" /> |
 
 | Smooth Recents Blur | Launcher Mod Settings |
 | :---: | :---: |
-| <img src="screenshots/recents.png" width="260" alt="Recents Blur" /> | <img src="screenshots/settings.png" width="260" alt="Launcher Settings" /> |
+| <img src="screenshots/recents.png" width="250" alt="Recents Blur" /> | <img src="screenshots/settings.png" width="250" alt="Launcher Settings" /> |
+
+</div>
 
 ---
 
 ## Requirements
 
-- **ROM:** HyperOS 4
-- **Root:** Magisk (`>= 20.4`), KernelSU, or APatch
-- **Companion Mods:** **App Vault** & **Theme Manager Mod by Kashi** are required for full functionality (widget stacking/stitching and theme integration).
+| Requirement | Details |
+| :--- | :--- |
+| **ROM** | HyperOS 4 (Android 16) |
+| **Root Solution** | Magisk (`>= 20.4`), KernelSU, or APatch |
+| **Companion Mods** | **App Vault** & **Theme Manager Mod by Kashi** *(required for widget stacking/stitching and full theme functionality)* |
 
 ---
 
 ## Installation
 
-1. Download the latest module ZIP (`HyperOS_Launcher_RELEASE-8.0.2.0-Nholm.zip`) from the [Releases](https://github.com/noirholm/Hyperos-Launcher/releases) page.
+1. Download **`HyperOS_Launcher_RELEASE-8.0.2.0-Nholm.zip`** from the [Releases](https://github.com/noirholm/Hyperos-Launcher/releases) page.
 2. Open **Magisk** / **KernelSU** / **APatch** -> **Modules** -> **Install from storage**.
-3. Select `HyperOS_Launcher_RELEASE-8.0.2.0-Nholm.zip` and flash it.
-   - The installer automatically detects whether your ROM places `MiuiHome` in `/system_ext/priv-app`, `/product/priv-app`, or `/system/priv-app`, clears stale Dalvik/package caches, and sets `.replace` cleanly.
+3. Flash `HyperOS_Launcher_RELEASE-8.0.2.0-Nholm.zip`.
+   - The installer automatically detects `MiuiHome` in `/system_ext/priv-app`, `/product/priv-app`, or `/system/priv-app`, clears stale Dalvik/package caches, and applies `.replace` cleanly.
 4. **Reboot** your device.
-5. On first boot, `service.sh` will automatically build the ART `speed` cache for `com.miui.home` in the background.
+5. On first boot, `service.sh` automatically compiles the ART `speed` cache for `com.miui.home` in the background.
 
 ### Troubleshooting
-- **Conflicts:** If you have another module that modifies `MiuiHome` (e.g., an older `HyperOS_Launcher` or blur-fix module), disable or remove it before rebooting.
-- **Updated Launcher in `/data/app`:** If you previously installed a System Launcher update manually or via APK, uninstall updates for **System launcher** (*Settings -> Apps -> Manage apps -> System launcher -> Uninstall updates*) so the module's version takes effect cleanly.
+- **Module Conflicts:** Disable or remove any other active module that overrides `MiuiHome` (such as older `HyperOS_Launcher` or blur-fix modules) before rebooting.
+- **Existing `/data/app` Update:** If you previously installed a System Launcher update via APK, uninstall updates (*Settings -> Apps -> Manage apps -> System launcher -> Uninstall updates*) so the module version takes effect cleanly.
 
 ---
 
 ## Credits
 
-- **Nholm (Project Xpider)** — HyperOS 4 rebuild, Soft/Frosted Glass tuning, animation/performance fixes, and module packaging.
-- **Kashi** — Original Launcher Mod v7.5 base, App Vault & Theme Manager mods.
+- **Nholm (Project Xpider)** — [`@noirholm`](https://github.com/noirholm) — HyperOS 4 rebuild, Soft/Frosted Glass tuning, animation/performance fixes, and module packaging.
+- **Kashi** — `kakashi_1v1` (GitHub) — Original Launcher Mod v7.5 base, App Vault & Theme Manager mods.
+- **Antigravity** — AI engineering & reverse-engineering assistant.
