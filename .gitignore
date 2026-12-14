@@ -1,0 +1,10 @@
+*.apk
+*.zip
+*.dex
+*.jar
+*.smali
+smali*/
+build/
+tmp/
+.DS_Store
+Thumbs.db
