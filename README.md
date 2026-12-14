@@ -7,7 +7,7 @@
 A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / KernelSU / APatch module — evolved from **Launcher Mod v7.5 by Kashi** and engineered for **HyperOS 4**.
 
 [![Version](https://img.shields.io/badge/Release-8.0.2.0--Nholm-blue?style=for-the-badge)](https://github.com/noirholm/Hyperos-Launcher/releases)
-[![Target](https://img.shields.io/badge/Target-HyperOS%204-orange?style=for-the-badge)](#requirements)
+[![Target](https://img.shields.io/badge/Target-HyperOS%203%20%2F%204-orange?style=for-the-badge)](#requirements)
 [![Runtime](https://img.shields.io/badge/Base-Java%20%2F%20Kotlin%20(ART)-success?style=for-the-badge)](#architecture-note)
 [![Source](https://img.shields.io/badge/Source-Closed%20Source-lightgrey?style=for-the-badge)](#)
 
@@ -72,7 +72,7 @@ A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / Kernel
 
 | Requirement | Details |
 | :--- | :--- |
-| **ROM** | HyperOS 4 (Android 16) |
+| **ROM** | **HyperOS 3 / 4** *(Note: HOS4 Native Soft Glass won't work on HyperOS 3)* |
 | **Root Solution** | Magisk (`>= 20.4`), KernelSU, or APatch |
 | **Companion Mods** | **Latest App Vault** & **Theme Manager** modules by **Kashi** *(required for widget stacking/stitching and full launcher functionality)* |
 
