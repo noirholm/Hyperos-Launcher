@@ -31,10 +31,11 @@ A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / Kernel
 ## Features
 
 ### Visuals & Glass Effects
-- **HOS4 Native Soft Glass & Frosted Glass** — Switchable Glass Texture Styles with refracted rim highlights across the dock, folders, search pill, and widgets.
+- **HOS4 Native Soft Glass & Frosted Glass** — Switchable Glass Texture Styles with refracted rim highlights across the dock, folders, search pill, and widgets *(Soft Glass requires HyperOS 4)*.
+- **Drag Reflection** — Real-time glass drag reflection effects when moving icons and widgets on the home screen.
+- **Notification Badge & Count Styles** — Full customization with **Edge Light**, **Badge Count in Center**, **Frosted Pill** count style, **Frost Light** / custom count colors, **Badge Accent Color**, **Edge Glow Opacity** slider, and **Badge Animation Speed** control.
 - **Smooth Recents & Full Edit Blur** — Smoothly eased blur transitions in Recents (`Disabled` / `Light` / `Heavy`) plus full-screen blur in Home Edit and Shortcut Menu popups.
 - **App Drawer Blur & Top-Left Quick Rename** — Clean rounded-corner blur in the App Drawer with a top-left quick rename pen icon on long-press (without resize clutter).
-- **Notification Badge Edge Light & Frosted Pill** — Customizable notification badge styles (`Edge Light`, `Badge count in center`, `Frosted Pill`), adjustable edge glow opacity, accent colors, and animation speed.
 
 ### Productivity & Navigation
 - **Widget Stacking & Widget Stitching** — Native widget stacking and multi-widget stitching directly on the home screen.
@@ -42,9 +43,9 @@ A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / Kernel
 - **Recents Shortcut Wheel** — Quick-access shortcut wheel in Recents.
 - **Off-Page App Closing Animation** — Smooth off-page app close animations with refined wallpaper parallax.
 
-### Performance & Stability
+### Performance & Compatibility
+- **All High-End Features Unlocked for Low-End Devices** — Flagship animations, blur pipelines, and visual effects unlocked regardless of device tier.
 - **Lite Mode for Low-End Devices** — Toggleable Lite Mode in Launcher Settings to disable intensive textures for battery saving and smoother performance on lower-end hardware.
-- **High-End Features Unlocked for All** — Flagship animations, blur pipelines, and visual effects unlocked regardless of device tier.
 - **Animation & Render Fixes** — Eliminates UI-thread wallpaper decoding stalls during folder close, prevents stale workspace scroll springs from cancelling folder close animations, and fixes recents/quick-switch blur layering.
 
 ### Module Feature
