@@ -74,7 +74,7 @@ A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / Kernel
 | :--- | :--- |
 | **ROM** | HyperOS 4 (Android 16) |
 | **Root Solution** | Magisk (`>= 20.4`), KernelSU, or APatch |
-| **Companion Mods** | **App Vault** & **Theme Manager Mod by Kashi** *(required for widget stacking/stitching and full theme functionality)* |
+| **Companion Mods** | **Latest App Vault** & **Theme Manager** modules by **Kashi** *(required for widget stacking/stitching and full launcher functionality)* |
 
 ---
 
@@ -87,8 +87,13 @@ A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / Kernel
 4. **Reboot** your device.
 5. On first boot, `service.sh` automatically compiles the ART `speed` cache for `com.miui.home` in the background.
 
+> [!WARNING]
+> **Disable Conflicting Modules Before Rebooting:**
+> You **must turn off or remove** any other Magisk/KernelSU modules targeting the launcher — including the **Rust Launcher module** and **Blur Fix module by Kashi** — if they are currently active. Leaving them enabled will override `MiuiHome` or cause crashes/visual glitches.
+
 ### Troubleshooting
-- **Module Conflicts:** Disable or remove any other active module that overrides `MiuiHome` (such as older `HyperOS_Launcher` or blur-fix modules) before rebooting.
+- **Module Conflicts:** Ensure no other `MiuiHome` / Launcher module (such as the Rust Launcher module, older `HyperOS_Launcher`, or Kashi's Blur Fix module) is enabled in Magisk / KernelSU / APatch.
+- **Dependencies:** Make sure you have the **latest App Vault** and **Theme Manager** modules by Kashi installed and active for full launcher functionality.
 - **Existing `/data/app` Update:** If you previously installed a System Launcher update via APK, uninstall updates (*Settings -> Apps -> Manage apps -> System launcher -> Uninstall updates*) so the module version takes effect cleanly.
 
 ---
