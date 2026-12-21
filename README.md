@@ -11,7 +11,7 @@ A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / Kernel
 [![Runtime](https://img.shields.io/badge/Base-Java%20%2F%20Kotlin%20(ART)-success?style=for-the-badge)](#architecture-note)
 [![Source](https://img.shields.io/badge/Source-Closed%20Source-lightgrey?style=for-the-badge)](#)
 
-[Download Latest Release](https://github.com/noirholm/Hyperos-Launcher/releases) • [Features](#features) • [Screenshots](#screenshots) • [Installation](#installation) • [Credits](#credits)
+[Download Latest Release](https://github.com/noirholm/Hyperos-Launcher/releases) • [Demo](#demo) • [Features](#features) • [Screenshots](#screenshots) • [Installation](#installation) • [Credits](#credits)
 
 </div>
 
@@ -50,6 +50,18 @@ A tuned, rebuilt **HyperOS 4 System Launcher (`com.miui.home`)** Magisk / Kernel
 
 ### Module Feature
 - **Auto ART Speed Cache on First Boot** — Automatically runs `cmd package compile -m speed -f com.miui.home` on first boot via `service.sh` for instant responsiveness and zero cold-start jank.
+
+---
+
+## Demo
+
+<div align="center">
+
+<video src="docs/demo.mp4" controls width="300" playsinline></video>
+
+**[Watch / Download Demo Video (`docs/demo.mp4`)](docs/demo.mp4)** — Rapid single-app & parallel open/close, folder zoom, and liquid widget stack flips running **HyperOS 4 (`RELEASE-8.0.3.4-Nholm`)**.
+
+</div>
 
 ---
 
